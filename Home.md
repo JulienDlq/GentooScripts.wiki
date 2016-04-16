@@ -6,6 +6,8 @@ Il est composé de 3 scripts, d'un fichier d'initialisation et d'un fichier de c
 
 ## init
 
+Ce fichier est sourcé par tous les scripts, il contient un moyen rapide de déterminer si l'utilisateur courant est administrateur ou non. En effet, chacun de ces scripts nécessitent des droits d'administrateur pour fonctionner.
+
 ## gentoo-save-config
 
 ## gentoo-maj.sh
