@@ -10,6 +10,8 @@ Ce fichier est sourcé par tous les scripts, il contient un moyen rapide de dét
 
 ## gentoo-save-config
 
+Ce fichier n'est sourcé que par le script gentoo-save.sh, il contient un moyen simple de préciser quels sont les fichiers ou dossiers concernés par la sauvegarde.
+
 ## gentoo-maj.sh
 
 ## gentoo-grub.sh
